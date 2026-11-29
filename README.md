@@ -12,6 +12,10 @@ PTSource Mulinux is a dedicated initiative focused on maintaining and sustaining
 |         :---:         | 
 | 486 processor or better, 16–32 MB RAM and 50 MB HD free. | 
 
+## Download
+
+[![Maintenance](/images/maintained.svg)](https://wiki.ptsource.eu/soft/mvmdos/start) [![You can download here.](/images/version-9-red.svg)](https://wiki.ptsource.eu/soft/mvmdos/start) [![You can download here.](/images/download-here-green.svg)](https://wiki.ptsource.eu/soft/mvmdos/start) [![Help here.](/images/docs-here-blue.svg)](https://wiki.ptsource.eu/soft/mvmdos/start)
+
 ## Screenshots
 <img src="https://raw.githubusercontent.com/ptsource/MuLinux/master/images/01.PNG" width="33%"><img src="https://raw.githubusercontent.com/ptsource/MuLinux/master/images/02.PNG" width="33%"><img src="https://raw.githubusercontent.com/ptsource/MuLinux/master/images/03.PNG" width="33%">
 <img src="https://raw.githubusercontent.com/ptsource/MuLinux/master/images/04.PNG" width="33%"><img src="https://raw.githubusercontent.com/ptsource/MuLinux/master/images/05.PNG" width="33%"><img src="https://raw.githubusercontent.com/ptsource/MuLinux/master/images/06.PNG" width="33%">
