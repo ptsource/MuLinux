@@ -8,6 +8,10 @@ MuLinux was an Italian, English-language lightweight Linux distribution maintain
 
 PTSource Mulinux is a dedicated initiative focused on maintaining and sustaining the legacy of professor Michele Andreoli's MuLinux project. MuLinux, renowned for its minimalistic design, is a lightweight, flexible Linux distribution that can run on older hardware with limited resources. PTSource Mulinux aims to preserve this valuable piece of open-source history by updating and improving the existing MuLinux codebase, ensuring compatibility with modern systems while retaining its original simplicity and efficiency. The project also emphasizes community engagement, encouraging contributions and support to keep the spirit of MuLinux alive for future generations of users and developers.
 
+|  System requirements  |
+|         :---:         | 
+| 486 processor or better, 16–32 MB RAM and 50 MB HD free. | 
+
 ## Screenshots
 <img src="https://raw.githubusercontent.com/ptsource/MuLinux/master/images/01.PNG" width="33%"><img src="https://raw.githubusercontent.com/ptsource/MuLinux/master/images/02.PNG" width="33%"><img src="https://raw.githubusercontent.com/ptsource/MuLinux/master/images/03.PNG" width="33%">
 <img src="https://raw.githubusercontent.com/ptsource/MuLinux/master/images/04.PNG" width="33%"><img src="https://raw.githubusercontent.com/ptsource/MuLinux/master/images/05.PNG" width="33%"><img src="https://raw.githubusercontent.com/ptsource/MuLinux/master/images/06.PNG" width="33%">
