@@ -23,3 +23,10 @@ PTSource Mulinux is a dedicated initiative focused on maintaining and sustaining
 ## Homepage & Group
 [![Visit homepage.](/images/homepage-here-yellowgreen.svg)](https://wiki.ptsource.eu/start)
 [![Visit group.](/images/facebook.svg)](https://www.facebook.com/groups/retrosoftware)
+
+<p align="center" width="100%">
+    <a href="https://store.ptsource.eu/soft/mvmdos/start" target="_blank"><img src="/images/bannerminivmdos.png" alt="PTSource MiniVMDOS"></a> 
+</p>
+<p align="center" width="100%">
+<a href="https://european-union.europa.eu/"><img src="https://raw.githubusercontent.com/ptsource/MuLinux/master/images/madeeu.png"></a><a  href="https://noaimovement.com/"><img src="https://raw.githubusercontent.com/ptsource/MuLinux/master/images/noai.png"></a>
+</p>
