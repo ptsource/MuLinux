@@ -20,6 +20,29 @@ PTSource Mulinux is a dedicated initiative focused on maintaining and sustaining
 <img src="https://raw.githubusercontent.com/ptsource/MuLinux/master/images/01.PNG" width="33%"><img src="https://raw.githubusercontent.com/ptsource/MuLinux/master/images/02.PNG" width="33%"><img src="https://raw.githubusercontent.com/ptsource/MuLinux/master/images/03.PNG" width="33%">
 <img src="https://raw.githubusercontent.com/ptsource/MuLinux/master/images/04.PNG" width="33%"><img src="https://raw.githubusercontent.com/ptsource/MuLinux/master/images/05.PNG" width="33%"><img src="https://raw.githubusercontent.com/ptsource/MuLinux/master/images/06.PNG" width="33%">
 
+## Features 
+
+* Disk partitioning and formatting tools.
+* EXT2 filesystem creation and maintenance.
+* Memory and swap management.
+* Kernel module loading and management.
+* Hardware detection and configuration utilities.
+* Modem, mouse, keyboard and video configuration tools.
+* File compression and archiving utilities.
+* System recovery and troubleshooting tools.
+* Boot and system configuration utilities.
+* DOS-compatible file handling and conversion tools.
+
+## Ideal uses
+
+* Revive older PCs and explore Linux on vintage hardware.
+* Learn Linux internals, shell commands and configuration.
+* Perform maintenance, diagnostics and recovery.
+* Build small legacy network servers and workstations.
+* Explore compact Linux environments.
+* Experience and preserve a unique chapter of Linux history.
+
+
 ## Homepage & Group
 [![Visit homepage.](/images/homepage-here-yellowgreen.svg)](https://wiki.ptsource.eu/start)
 [![Visit group.](/images/facebook.svg)](https://www.facebook.com/groups/retrosoftware)
