@@ -10,7 +10,7 @@ PTSource Mulinux is a dedicated initiative focused on maintaining and sustaining
 
 |  System requirements  |
 |         :---:         | 
-| 486 processor or better, 16–32 MB RAM and 50 MB HD free. | 
+| 486 processor or better, 8–32 MB RAM and 50 MB HD free. | 
 
 ## Download
 
